@@ -59,7 +59,7 @@ export default function Hero() {
             <Cloche3D />
             <span className="stage__chip stage__chip--top">Fresh from the pot</span>
             <span className="stage__chip stage__chip--bottom">Made in Ile-Ife</span>
-            <span className="stage__caption">Drag, hover or scroll to turn the plate</span>
+            <span className="stage__caption">Drag right to open • Drag left to close</span>
           </div>
         </div>
       </div>
